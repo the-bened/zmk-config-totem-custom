@@ -514,7 +514,7 @@ keymap {
             &kp U          &kp I          &kp A            &kp E              &kp O             /* | */        &kp S          &kp N              &kp R            &kp T            &kp D
 &lt ZMK DEL &kp LBKT       &kp SEMI       &kp SQT          &kp P              &kp Y             /* | */        &kp B          &kp M              &mt RCTRL COMMA  &mt LALT DOT     &kp J  &ht_mo_tog ZMK SYS
                                           /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
-                                          &mo SYM          &lt LCTRL SPACE    &kp LSHFT         /* | */        &kp RSHFT      &lt NAV SPACE      &mo SYM
+                                          &mo SYM          &mt LCTRL SPACE    &kp LSHFT         /* | */        &kp RSHFT      &lt NAV SPACE      &mo SYM
             >;
         };
 
