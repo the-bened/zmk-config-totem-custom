@@ -514,7 +514,7 @@ keymap {
             &kp U          &kp I          &kp A            &kp E              &kp O             /* | */        &kp S          &kp N              &kp R            &kp T            &kp D
 &lt ZMK DEL &kp LBKT       &kp SEMI       &kp SQT          &kp P              &kp Y             /* | */        &kp B          &kp M              &mt RCTRL COMMA  &mt LALT DOT     &kp J  &ht_mo_tog ZMK SYS
                                           /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
-                                          &mo SYM          &mt LCTRL SPACE    &kp LSHFT         /* | */        &kp RSHFT      &lt NAV SPACE      &mo SYM
+                                          &mo SYM          &lt NAV SPACE      &kp LSHFT         /* | */        &kp RSHFT      &lt NAV SPACE      &mo SYM
             >;
         };
 
@@ -534,7 +534,7 @@ keymap {
          &kp HOME       &kp LEFT      &kp DOWN        &kp RIGHT           &kp END            /* | */        &kp RA(E)      &kp N4             &kp N5          &kp N6            &kp Z
 &trans   &mt LGUI ESC   &mt LALT TAB  &mt LCTRL RET   &kp PG_DN           &kp INS            /* | */        &kp N0         &kp N1             &mt RCTRL N2    &mt LALT N3       &mt RGUI EQUAL  &trans
                                       /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
-                                      &kp SPACE       &mt LSHFT N0        &kp RET            /* | */        &kp RET        &none              &kp PAUSE_BREAK
+                                      &kp SPACE       &mt LSHFT N0        &kp RET            /* | */        &kp RET        &mt RSHFT N0       &kp PAUSE_BREAK
             >;
         };
 
